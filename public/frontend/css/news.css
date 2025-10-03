@@ -1,0 +1,236 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    box-sizing: border-box;
+    height: auto;
+    
+    
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100%;
+   
+    overflow-x: hidden;
+    
+}
+  
+    .navbar{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        background-color: #312e81;
+        width: 100%;
+        padding: 20px 0;
+        box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+    }
+    
+    .logo {
+        color: white;
+        font-size: 24px;
+        margin-bottom: -5px;
+        margin-left: 10px;
+    }
+
+    .addnews{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: fixed;
+        right: 70px;
+        top: 7px;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        color: rgb(224, 224, 224);
+        box-shadow: 0 4px 8px rgba(160, 160, 160, 0.1);
+        background-color: transparent;
+        transition: bottom 0.3s ease-in-out;
+    }
+    
+    .search-bar {
+        padding: 10px;
+        width: 80%;
+        border-radius: 5px;
+        border: none;
+        outline: none;
+        margin-top: -5px;
+    }
+    
+    .user-icon img {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+    }
+    
+    .content {
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        flex-direction: row;
+        flex: 1;
+        gap: 1rem;
+        margin-top: 10px;
+        padding: 20px;  
+        background-color: #f4f4f4;
+        overflow-y: auto;
+        height: max-content;
+    }
+    
+    .news-container {
+        max-width: 1000px;
+        margin: auto;
+        background-color: #ffffff;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        line-height: 1.8;
+    }
+    
+    .news-title {
+        font-size: 24px;
+        font-weight: bold;
+        color: #20232a;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    
+    .deskripsi {
+        word-wrap: break-word; /* atau word-break: break-word */
+  overflow-wrap: break-word;
+        
+    }
+.author{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: column;
+    background-color: #ffffff;
+    width: 400px;
+    border-radius: 15px;
+    height: auto;
+    padding-bottom: 10px;
+    gap: 1rem   ;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.penulis{
+    margin-left:15px ;
+}
+    .komentar{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 85%;
+    }
+    .comment-box {
+      width: 100%;
+      background-color: #fff;
+      width: 100%;
+      padding: 0px;
+      border-radius: 10px;
+      margin-top: 100px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .comment-box h2 {
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    .add-btn {
+      background-color: #4f46e5;
+      color: white;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .add-btn:hover {
+      background-color: #3730a3;
+    }
+
+    .comment-form {
+      margin-top: 20px;
+      display: none;
+    }
+
+    .comment-form textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      resize: vertical;
+    }
+
+    .comment-form button {
+      margin-top: 10px;
+      padding: 10px 16px;
+      background-color: #16a34a;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .comment-form button:hover {
+      background-color: #15803d;
+    }
+
+    .comment-item {
+      display: flex;
+      flex-direction: column;
+      background-color: #f0f0f0;
+      padding: 16px;
+      border-radius: 6px;
+      margin-top: 16px;
+      gap: 32px;
+    }
+
+    .comment-item div{
+      background-color: #4f46e5;
+      color: #ccc;
+      padding: 6px;
+      border-radius: 16px;
+    }
+
+    .comment-header {
+      display: flex;
+      justify-content: space-between;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .comment-body {
+      margin-top: 8px;
+    }
+
+    .comment-actions {
+      margin-top: 10px;
+      text-align: right;
+    }
+
+    .comment-actions button {
+      background: none;
+      border: none;
+      color: #1d4ed8;
+      cursor: pointer;
+      margin-left: 10px;
+      color: #ccc;
+
+    }
+
+    .comment-actions button:hover {
+      text-decoration: underline;
+    }
+  

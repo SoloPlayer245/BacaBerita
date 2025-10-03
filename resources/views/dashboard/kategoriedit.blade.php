@@ -1,0 +1,46 @@
+@extends('layouts.dash')
+
+@section('content')
+    <!-- Main Content -->
+    <div class="content-area flex-grow overflow-y-auto">
+        <!-- Mobile Menu Button -->
+        <div class="md:hidden p-4">
+            <button onclick="toggleMobileMenu()" class="mobile-menu-btn bg-blue-800 text-white p-2 rounded">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- Header -->
+        <div class="p-4 border-b flex justify-between items-center bg-white">
+            <h1 class="text-2xl font-bold text-gray-800">Edit News</h1>
+        </div>
+        
+        <!-- Stats Cards -->
+        <div class="mt-6 px-4 sm:px-6 lg:px-8">
+            <div class="bg-white shadow rounded-2xl overflow-hidden">
+                <form  action="{{route('kategori.update',$kategori->id)}}"method="POST" class="p-6 space-y-6" enctype="multipart/form-data">
+                    @csrf
+                    @method('PUT')
+                    <div>
+                        <h2 class="text-xl font-semibold text-gray-800">Edit Kategori</h2>
+                        <p class="text-sm text-gray-500">edit kategori disini.</p>
+                    </div>
+                    <div>
+                        <label for="nama_kategori" class="block text-sm font-medium text-gray-700 mb-1">Kategori</label>
+                        <input type="text" name="nama_kategori" id="nama_kategori" required value="{{ $kategori->nama_kategori }}"
+                            class="block w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                    </div>
+                    <div class="flex justify-end gap-2">
+                        <a href="{{ route('dashboard.article') }}"
+                            class="inline-flex items-center justify-center px-5 py-2.5 bg-gray-600 text-white text-sm font-semibold rounded-md shadow hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-500 transition">
+                            Kembali
+                        </a>
+                        <button type="submit" class="inline-flex items-center justify-center px-5 py-2.5 bg-blue-600 text-white text-sm font-semibold rounded-md shadow hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition">
+                            Simpan
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+@endsection

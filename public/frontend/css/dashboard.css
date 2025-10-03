@@ -1,0 +1,35 @@
+d*{
+    text-decoration: none;
+}
+body{
+    background-color: rgb(184, 186, 187);
+}
+.pembuka{
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.controller{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    
+}
+.card{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgba(255, 255, 255, 0.661);
+    width: 400px;
+    height: 200px;
+    border-radius: 20px;
+}
+.card p{
+    font-weight: bold;
+    font-size: 24px;
+}
